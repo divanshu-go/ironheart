@@ -1,241 +1,221 @@
 ubiquitySlideshowDirectoryCb({
     "zh_CN": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "zh_TW": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "zh_HK": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "ja": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "ko": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "de": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "fr": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "es": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "ru": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "it": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "pt": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "pt_BR": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "vi": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "th": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "ar": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "nl": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "sv": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "pl": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "tr": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     },
     "ro": {
         "slides": [
-            "apps.html",
-            "build.html",
-            "gaming.html",
-            "privacy.html",
-            "root.html",
-            "support.html",
-            "welcome.html"
+            "welcome.html",
+            "agentic.html",
+            "natural-language.html",
+            "security.html",
+            "built-for-everyone.html",
+            "support.html"
         ],
         "media": []
     }
