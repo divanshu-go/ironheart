@@ -1,5 +1,6 @@
 # CX Boot Animation Script
-# Loads 240 frames and animates them in a loop
+# Loads 240 frames and animates them once from first to last frame
+# Animation stops at the last frame and does not loop
 
 # Load all 240 frames into an array (frame_0001.png to frame_0240.png)
 for(i = 0; i <= 239; i++) {
@@ -29,14 +30,16 @@ sprite.SetY(pos_y);
 # Frame counter (0-239)
 count = 0;
 
-# Refresh callback function - cycles through frames
+# Refresh callback function - plays frames once, stops at last frame
 fun refresh_callback () {
+    # Stop at last frame (239) - don't loop
+    if (count < 239) {
+        count = count + 1;
+    }
+    
     sprite.SetImage(cx_frame_arr[count]);
     sprite.SetOpacity(1);
     sprite.SetZ(15);
-    
-    # Increment frame counter and loop back to 0 after frame 239
-    count = (count + 1) % 240;
 }
 
 # Set the refresh function
